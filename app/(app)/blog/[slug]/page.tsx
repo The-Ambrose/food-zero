@@ -5,10 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { MdArrowBackIosNew } from "react-icons/md";
 
-interface pageProps {
-  params: { slug: string };
-}
-const SinglePost = ({ params }: pageProps) => {
+const SinglePost = () => {
   return (
     <div className="main-container-single-post">
       <HeaderComponent

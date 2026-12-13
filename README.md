@@ -2,7 +2,7 @@
 
 ![Food Zero Restaurant](/public/static/FoodZero.webp)
 
-The **Food Zero Restaurant Page** is a web application built using Next.js 13 and Firebase, designed for a restaurant to showcase their menu, provide an about page, and offer an admin interface to manage products, menus, and colors. This document provides an overview of the project, installation instructions, and key features.
+The **Food Zero Restaurant Page** is a web application built using Next.js 16 and Firebase, designed for a restaurant to showcase their menu, provide an about page, and offer an admin interface to manage products, menus, and colors. This document provides an overview of the project, installation instructions, and key features.
 
 ## Table of Contents
 
@@ -44,7 +44,7 @@ Before you begin, make sure you have Node.js and npm (Node Package Manager) inst
 
 ## Technologies Used
 
-- **Next.js 13:** A React framework for building server-rendered applications.
+- **Next.js 16:** A React framework for building server-rendered applications.
 - **Firebase:** A cloud-based platform for building web and mobile applications.
 - **React:** A JavaScript library for building user interfaces.
 - **SASS:** A CSS extension language that enables more advanced styling capabilities.
