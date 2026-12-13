@@ -678,8 +678,28 @@
 
 /*******************Testimonial Card*********************/
 
-.styles-module_item-tracker__3bypy {
+.testiomnials-container-home {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 6rem) / 2.5);
   gap: 4rem;
+  width: 100%;
+  padding: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  > * {
+    scroll-snap-align: start;
+  }
+
+  @media (max-width: 1010px) {
+    grid-auto-columns: calc((100% - 2rem) / 1.5);
+  }
+
+  @media (max-width: 740px) {
+    grid-auto-columns: 100%;
+  }
 }
 
 .testimonial-container-main {
